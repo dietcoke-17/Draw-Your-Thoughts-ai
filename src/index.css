@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-midnight: #001b29;
+    --bg-card-dark: #002538;
+    --color-cyan: #00c8f0;
+    --color-cyan-hover: #33d4f4;
+    --color-white: #ffffff;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'Roboto Mono', monospace;
+  }
+
+  body {
+    background-color: #001b29;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Site max container */
+.site-max {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  width: 100%;
+}
+
+/* Buttons matching target screenshot */
+.btn-solid-cyan {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #00c8f0;
+  color: #001b29;
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.3rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.btn-solid-cyan:hover {
+  background-color: #33d4f4;
+  box-shadow: 0 4px 16px rgba(0, 200, 240, 0.4);
+}
+
+.btn-outline-cyan-thin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: #00c8f0;
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.65rem 1.3rem;
+  border-radius: 4px;
+  border: 1px solid #00c8f0;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-cyan-thin:hover {
+  background-color: rgba(0, 200, 240, 0.15);
+  color: #ffffff;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  background-color: #00c8f0;
+  color: #001b29;
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+  background-color: #33d4f4;
+  box-shadow: 0 6px 20px rgba(0, 200, 240, 0.35);
+}
+
+/* Custom animated underline */
+.uline {
+  position: relative;
+  text-decoration: none;
+}
+
+.uline::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #00c8f0;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s ease;
+}
+
+.uline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
